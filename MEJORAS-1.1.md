@@ -8,7 +8,7 @@ va primero.
 
 ## A. Bloquea la carga del catálogo real
 
-Tu novia va a pasar horas en estas pantallas metiendo cientos de
+La usuaria va a pasar horas en estas pantallas metiendo cientos de
 productos. Un defecto aquí se paga en trabajo manual que toca rehacer.
 
 ### A1. El modal de compras es muy pequeño
